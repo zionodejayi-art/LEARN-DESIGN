@@ -37,6 +37,8 @@ nav ul{
   display: none;
 }
 
+
+
 nav li:hover{
 color: #980ffa;
 }
@@ -243,16 +245,8 @@ border-bottom: 1px solid rgb(175, 173, 173);
   line-height: 1;
 }
 
-/* mobile */
-@media (max-width: 600px) {
-  body {
-    padding: 20px;
-  }
 
-  .course {
-    padding: 22px;
-  }
-}
+
 
 .trial-card{
   background-color:#faf5ff ;
@@ -374,18 +368,6 @@ font-size: 20px;
 .author-info span {
   font-size: 14px;
   color: #6b7280;
-}
-
-/* mobile */
-@media (max-width: 600px) {
-  .testimonial-card {
-    padding: 30px 20px;
-  }
-
-  .testimonial-text {
-    font-size: 15px;
-    color: gray;
-  }
 }
 
 .ext{
@@ -522,9 +504,10 @@ font-size: 20px;
 
 @media (max-width: 500px) {
 
-  /* ===== HEADER ===== */
+ 
   header {
     padding: 14px 16px;
+    width: 100%;
   }
 
   nav {
@@ -534,12 +517,12 @@ font-size: 20px;
     justify-content: space-between;
   }
 
-  /* hide links */
+  
   nav ul {
     display: none;
   }
 
-  /* show hamburger */
+  
   .arm {
     display: block;
     font-size: 26px;
@@ -547,19 +530,20 @@ font-size: 20px;
     cursor: pointer;
   }
 
-  /* show get started */
+  
   .started {
-    display: inline-block;
+    /* display: inline-block; */
     padding: 8px 14px;
     font-size: 13px;
     border-radius: 8px;
+    margin-left: 180PX;
   }
 
   header h2 {
     font-size: 18px;
   }
 
-  /* ===== HERO ===== */
+
   .jee {
     padding: 20px 14px;
   }
@@ -573,7 +557,7 @@ font-size: 20px;
     font-size: 15px;
   }
 
-  /* ===== ICON / DOM SECTION ===== */
+ 
   .DOM {
     flex-direction: column;
     gap: 25px;
@@ -589,7 +573,7 @@ font-size: 20px;
     padding: 30px 10px;
   }
 
-  /* ===== COURSES ===== */
+
   .courses {
     padding: 0 14px;
   }
@@ -613,7 +597,7 @@ font-size: 20px;
     font-size: 14px;
   }
 
-  /* ===== TRIAL CARD ===== */
+
   .trial-card {
     padding: 20px;
   }
@@ -630,7 +614,7 @@ font-size: 20px;
     text-align: center;
   }
 
-  /* ===== TESTIMONIAL ===== */
+
   .testimonial-card {
     padding: 24px 16px;
   }
@@ -645,7 +629,7 @@ font-size: 20px;
     gap: 10px;
   }
 
-  /* remove bad offsets */
+  
   .ext {
     margin-left: 0;
     padding: 15px;

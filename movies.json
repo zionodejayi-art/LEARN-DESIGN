@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "image": "graphics.jpg",
+    "videoUrl": "https://www.youtube.com/embed/g7KhDLVVmLI?si=XpRgfG29979iTxOi",
+    "courseTitle": "Logo Design Masterclass",
+    "description": "Learn to create professional logos from concept to final design using industry-standard...",
+    "duration": 20,
+    "courseLevl": "Intermediate"
+  },
+  {
+    "id": 2,
+    "image": "the-new-york-public-library-6V7sjzw4zMU-unsplash.jpg",
+    "videoUrl": "https://www.youtube.com/embed/GJtgUdsiJVI?si=QAvxX--Q2fHQyP3M",
+    "courseTitle": "Color Theory Essentials",
+    "description": "Master color psychology and create harmoniouspalettes that elevate your designs.",
+    "duration": 20,
+    "courseLevl": "Beginner"
+  },
+  {
+    "id": 3,
+    "image": "the-new-york-public-library-YvTdlk9ybKA-unsplash.jpg",
+    "videoUrl": "https://www.youtube.com/embed/8P_WODY1c74?si=Ba5Rk48bCbcqBY4I",
+    "courseTitle": "Graphics Basics",
+    "description": "Learn to create professional logos from concept to final design using industry-standard...",
+    "duration": 20,
+    "courseLevl": "Beginner"
+  }
+]

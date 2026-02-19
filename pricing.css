@@ -1,0 +1,287 @@
+header{
+    position: sticky;
+    top: 0;
+    z-index: 500;
+    display: flex;
+    background-color: white;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 1px 3px 1px;;
+    padding: 20px 30px;
+    
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+      font-family: "Roboto", sans-serif;
+}
+nav{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+nav ul{
+    display: flex;
+    gap: 30px;
+    list-style: none;
+    align-items: center;
+    font-family: "Roboto", sans-serif;
+    cursor: default;
+}
+
+.arm{
+  color: #8a2cff;
+  list-style: none;
+  display: none;
+}
+
+nav li:hover{
+color: #980ffa;
+}
+
+.started{
+    border: none;
+    border-radius: 10px;
+    background: #980ffa;
+    padding: 10px 20px;
+    color: #fff;
+    font-weight: 600;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.started:hover{
+    background-color: #6109a0;
+}
+
+ header h2{
+     font-family: "Roboto", sans-serif;
+     color: #980ffa;
+     cursor: not-allowed;
+}
+
+.guide h1{
+    font-family: "Roboto", sans-serif;
+    font-weight: bold;
+    text-align: center;
+    margin-top: 40px;
+    color: #1e2939;
+    font-size: 39px;
+}
+
+.guide p{
+      font-family: "Roboto", sans-serif;
+      text-align: center;
+      font-size: 20px;
+      margin-top: 10px;
+}
+
+.pricing-toggle {
+  position: relative;
+  width: 320px;
+  margin: 30px auto;
+  display: flex;
+  background: #e5e7eb;
+  border-radius: 40px;
+  padding: 6px;
+}
+
+/* Sliding Purple Background */
+.slider {
+  position: absolute;
+  top: 6px;
+  left: 6px;
+  width: calc(50% - 6px);
+  height: calc(100% - 12px);
+  background: linear-gradient(135deg, #a855f7, #7c3aed);
+  border-radius: 40px;
+  transition: 0.4s ease;
+  z-index: 1;
+}
+
+/* Move slider to right */
+.pricing-toggle.yearly .slider {
+  transform: translateX(100%);
+}
+
+.toggle-btn {
+  flex: 1;
+  border: none;
+  background: transparent;
+  padding: 14px 0;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  position: relative;
+  z-index: 2;
+  color: #374151;
+  transition: 0.3s;
+}
+
+.toggle-btn.active {
+  color: white;
+}
+
+/* Badge */
+.badge {
+  position: absolute;
+  top: -18px;
+  right: -20px;
+  background: #22c55e;
+  color: white;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+
+/* Responsive */
+@media (max-width: 600px) {
+  .toggle-btn {
+    padding: 12px 24px;
+    font-size: 16px;
+  }
+
+  .badge {
+    font-size: 12px;
+    padding: 4px 10px;
+  }
+}
+
+.pricing-section {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 60px 20px;
+  flex-wrap: wrap;
+}
+
+/* Card */
+.card {
+  background: white;
+  width: 320px;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+  position: relative;
+  transition: 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border: 1px solid  #c192ed ;
+}
+
+/* Highlight Pro */
+.card.pro {
+  border: 2px solid #a855f7;
+  background: #faf5ff;
+}
+
+/* Popular Badge */
+.popular {
+  position: absolute;
+  top: -12px;
+  left: 20px;
+  background: #a855f7;
+  color: white;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* Title */
+.card h3 {
+  font-size: 22px;
+  margin-bottom: 6px;
+  color: #1f2937;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 20px;
+}
+
+/* Price */
+.price {
+  font-size: 34px;
+  margin-bottom: 20px;
+  color: #111827;
+}
+
+.price span {
+  font-size: 16px;
+  color: #6b7280;
+}
+
+/* List */
+.card ul {
+  list-style: none;
+  margin-bottom: 25px;
+}
+
+.card ul li {
+  margin-bottom: 10px;
+  font-size: 14px;
+  color: #374151;
+}
+
+/* Buttons */
+.btn {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn.dark {
+  background: #1f2937;
+  color: white;
+}
+
+.btn.dark:hover {
+  background: #111827;
+}
+
+.btn.purple {
+  background: linear-gradient(135deg, #a855f7, #7c3aed);
+  color: white;
+}
+
+.btn.purple:hover {
+  opacity: 0.9;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .pricing-section {
+    gap: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .pricing-section {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .card {
+    width: 90%;
+  }
+}
+
+.year-note {
+  font-size: 13px;
+  color: #6b7280;
+  margin-top: -10px;
+  margin-bottom: 15px;
+}
+
+

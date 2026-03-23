@@ -19,16 +19,24 @@
     <header>
       <h2><b>Design Learn</b></h2>
       <nav>
-  <ul>
+  <ul id="navLinks">
     <li id="home"><b>Home</b></li>
     <li id="my-courses"><b>My Courses</b></li>
     <li id="tutorials"><b>Tutorials</b></li>
     <li id="about"><b>About</b></li>
     <li id="pricing"><b>Pricing</b></li>
+    <li id="setting" style="font-size: 20px;">
+<i class="fa fa-cog" aria-hidden="true"></i>
+</li>
   </ul>
-  <button class="started">Get Started</button>
-  <li class="arm"><i class="fa-solid fa-bars"></i></li>
+  <a href="/Getstarted.html">
+  <button class="started" id="getStarted">Get Started</button>
+    </a>
+  <div class="arm" id="menuToggle">
+    <i class="fa-solid fa-bars"></i>
+  </div>
 </nav>
+
 
     </header>
 
@@ -42,8 +50,10 @@
             our <br />
             comprehensive video courses
           </p>
-          
-                      <button class="cost" id="Browse-courses">Browse Courses</button>
+          <a href="/browse.html">
+  <button class="cost" id="Browse-courses">Browse Courses</button>
+</a>
+                      
                       
 
           <button class="lost" id="free-trial">Free Trial</button>
@@ -117,150 +127,25 @@
 
 
     <section>
-      <div class="pic-section">
-        <div class="pic">
-          <h1>Popular Tutorial Videos</h1>
-          <p>Start learning with our most popular courses</p>
-        </div>
-        <div class="video-section">
-          <div class="video">
-            <a href="/VIDEO.html">
-            <div class="lite">
-            <i class="fa-solid fa-play" style="color: #980ffa; "></i>
-            </a>
-              <img src="/assets/graphics.jpg" alt="" class="dell  "> 
-         
-            
-            
-            </div>
-            <h3>Logo Design Masterclass</h3>
-            <p>
-              Learn to create professional logos from concept <br />to final
-              design using industry-standard...
-            </p>
-            <p class="flex">
-              <span><i class="fa-regular fa-clock"></i> 2h30 </span>
-              <span
-                ><i class="fa-solid fa-chart-column"></i> Intermediate
-              </span>
-            </p>
-          <button class="enroll-btn">Enroll Now</button>
+  <div class="pic-section">
+    <div class="pic">
+      <h1>Popular Tutorial Videos</h1>
+      <p>Start learning with our most popular courses</p>
+    </div>
 
-          </div>
-          <div class="video">
-            
-             <div class="lite">
-            <i class="fa-solid fa-play" style="color: #980ffa;"></i>
-            <img
-              src="/assets/the-new-york-public-library-6V7sjzw4zMU-unsplash.jpg"
-              alt=""
-              class="dell"
-            />
-            </div>
-            <h3>Color Theory Essentials</h3>
-            <p>
-              Master color psychology and create harmonious <br />
-              palettes that elevate your designs.
-            </p>
-            <p class="flex">
-              <span><i class="fa-regular fa-clock"></i> 1h30 </span>
-              <span><i class="fa-solid fa-chart-column"></i> Beginner </span>
-            </p>
-     <button class="enroll-btn">Enroll Now</button>
+    <!-- Container for dynamically generated video cards -->
+     
+    <div class="video-section" id="video-section"></div>
 
-          </div>
-          <div class="video">
-             <div class="lite">
-            <i class="fa-solid fa-play" style="color: #980ffa;"></i>
-            <img
-              src="/assets/the-new-york-public-library-YvTdlk9ybKA-unsplash.jpg"
-              alt=""
-              class="dell"
-            />
-            </div>
-            <h3>Typography for Designers</h3>
-            <p>
-              Deep dive into typography principles, font pairing, and creating
-              readable, beautiful text layouts. ...
-            </p>
-            <p class="flex">
-              <span><i class="fa-regular fa-clock"></i> 3h15 </span>
-              <span
-                ><i class="fa-solid fa-chart-column"></i> Intermediate
-              </span>
-            </p>
-     <button class="enroll-btn">Enroll Now</button>
-
-          </div>
-        </div>
-        <div class="live-section">
-          <div class="video">
-          <div class="lite">
-            <i class="fa-solid fa-play" style="color: #980ffa;"></i>
-            <img
-              src="/assets/europeana-UGgNsZ8Zq_E-unsplash.jpg"
-              alt=""
-              class="dell"
-            />
-            </div>
-            <h3>Digital Illustration Basics</h3>
-            <p>
-              Start your illustration journey with fundamental techniques and
-              digital drawing tools.
-            </p>
-            <p class="flex">
-              <span><i class="fa-regular fa-clock"></i> 2h30 </span>
-              <span><i class="fa-solid fa-chart-column"></i> Beginner </span>
-            </p>
-        <button class="enroll-btn">Enroll Now</button>
-
-          </div>
-          <div class="video">
-             <div class="lite">
-            <i class="fa-solid fa-play" style="color: #980ffa;"></i>
-            <img
-              src="/assets/brandig.webp"
-              alt=""
-              class="dell"
-            />
-            </div>
-            <h3>Branding & Identity Design</h3>
-            <p>
-              Build complete brand identities from strategy to execution,
-              including logo systems and guidelines.
-            </p>
-            <p class="flex">
-              <span><i class="fa-regular fa-clock"></i> 2h30 </span>
-              <span><i class="fa-solid fa-chart-column"></i> Advanced </span>
-            </p>
-            <button class="enroll-btn">Enroll Now</button>
-
-          </div>
-          <div class="video">
-            <div class="lite">
-            <i class="fa-solid fa-play" style="color: #980ffa;"></i>
-            
-            <img
-              src="/assets/fun.png"
-              alt=""
-              class="dell"
-            />
-            </div>
-            <h3>Graphic Design Fundamentals</h3>
-            <p>
-              Comprehensive introduction to graphic design principles, tools,
-              and best practices for beginners.
-            </p>
-            <p class="flex">
-              <span><i class="fa-regular fa-clock"></i> 2h30 </span>
-              <span><i class="fa-solid fa-chart-column"></i> Beginner </span>
-            </p>
-          <button class="enroll-btn">Enroll Now</button>
-
-          </div>
-        </div>
-      </div>
-    </section>
+    <!-- Modal for playing videos -->
+    <div class="video-modal" id="video-modal">
+      <span class="close-btn">&times;</span>
+      <iframe src="" frameborder="0" allowfullscreen></iframe>
+      
+    </div>
+  </div>
+  
+</section>
 
 <section class="faq">
   <h1>Frequently Asked Questions</h1>

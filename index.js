@@ -20,18 +20,165 @@
 //   }
 // }
 
-const browseBtn = document.getElementById("Browse-courses");
-if (browseBtn) {
-  browseBtn.addEventListener("click", () => {
-    window.location.href = "/browse.html"; 
+const courses = [
+  {
+    "id": 1,
+    "image": "graphics.jpg",
+    "videoUrl": "https://www.youtube.com/embed/g7KhDLVVmLI?si=XpRgfG29979iTxOi",
+    "courseTitle": "Logo Design Masterclass",
+    "description": "Learn to create professional logos from concept to final design using industry-standard...",
+    "duration": 20,
+    "courseLevl": "Intermediate"
+  },
+  {
+    "id": 2,
+    "image": "the-new-york-public-library-6V7sjzw4zMU-unsplash.jpg",
+    "videoUrl": "https://www.youtube.com/embed/GJtgUdsiJVI?si=QAvxX--Q2fHQyP3M",
+    "courseTitle": "Color Theory Essentials",
+    "description": "Master color psychology and create harmoniouspalettes that elevate your designs.",
+    "duration": 20,
+    "courseLevl": "Beginner"
+  },
+  {
+    "id": 3,
+    "image": "the-new-york-public-library-YvTdlk9ybKA-unsplash.jpg",
+    "videoUrl": "https://www.youtube.com/embed/8P_WODY1c74?si=Ba5Rk48bCbcqBY4I",
+    "courseTitle": "Graphics Basics",
+    "description": "Learn to create professional logos from concept to final design using industry-standard...",
+    "duration": 20,
+    "courseLevl": "Intermediate"
+  },
+  {
+    "id": 4,
+    "image": "the-new-york-public-library-YvTdlk9ybKA-unsplash.jpg",
+    "videoUrl": "https://www.youtube.com/embed/8P_WODY1c74?si=Ba5Rk48bCbcqBY4I",
+    "courseTitle": "Digital Illustration Basics",
+    "description": "Start your illustration journey with fundamental techniques and digital drawing tools.",
+    "duration": 20,
+    "courseLevl": "Beginner"
+  },
+  {
+    "id": 5,
+    "image": "the-new-york-public-library-YvTdlk9ybKA-unsplash.jpg",
+    "videoUrl": "https://www.youtube.com/embed/8P_WODY1c74?si=Ba5Rk48bCbcqBY4I",
+    "courseTitle": "Branding & Identity Design",
+    "description": "Build complete brand identities from strategy to execution, including logo systems and guidelines.",
+    "duration": 20,
+    "courseLevl": "Advanced"
+  },
+  {
+    "id": 6,
+    "image": "the-new-york-public-library-YvTdlk9ybKA-unsplash.jpg",
+    "videoUrl": "https://www.youtube.com/embed/8P_WODY1c74?si=Ba5Rk48bCbcqBY4I",
+    "courseTitle": "Graphic Design Fundamentals",
+    "description": "Comprehensive introduction to graphic design principles, tools, and best practices for beginners.",
+    "duration": 20,
+    "courseLevl": "Beginner"
+  }
+];
+
+const container = document.getElementById('video-section');
+const modal = document.getElementById('video-modal');
+const modalIframe = modal.querySelector('iframe');
+const closeBtn = modal.querySelector('.close-btn');
+
+// Dynamically create cards
+courses.forEach(course => {
+  const card = document.createElement('div');
+  card.classList.add('video');
+  card.innerHTML = `
+    <div class="lite">
+      <i class="fa-solid fa-play "></i>
+      <img src="/assets/${course.image}" alt="${course.courseTitle}" class="dell"/>
+    </div>
+    <h3>${course.courseTitle}</h3>
+    <p>${course.description}</p>
+    <p class="flex">
+      <span><i class="fa-regular fa-clock"></i> ${course.duration} min</span>
+      <span><i class="fa-solid fa-chart-column"></i> ${course.courseLevl}</span>
+    </p>
+    <button class="enroll-btn">Enroll Now</button>
+  `;
+
+  // Add click to play video in modal
+  card.querySelector('.fa-play').addEventListener('click', () => {
+    modal.style.display = 'flex';
+    modalIframe.src = course.videoUrl + "?autoplay=1";
   });
-}
+
+  container.appendChild(card);
+});
+
+// Close modal
+closeBtn.addEventListener('click', () => {
+  modal.style.display = 'none';
+  modalIframe.src = '';
+});
+
+// Close modal when clicking outside iframe
+modal.addEventListener('click', e => {
+  if(e.target === modal){
+    modal.style.display = 'none';
+    modalIframe.src = '';
+  }
+});
+
+
+const menuToggle = document.getElementById("menuToggle");
+const navMenu = document.getElementById("navLinks");
+const icon = menuToggle.querySelector("i");
+
+// Toggle mobile menu
+menuToggle.addEventListener("click", () => {
+  navMenu.classList.toggle("show");
+
+  if (navMenu.classList.contains("show")) {
+    icon.classList.remove("fa-bars");
+    icon.classList.add("fa-xmark");
+  } else {
+    icon.classList.remove("fa-xmark");
+    icon.classList.add("fa-bars");
+  }
+});
+
+
+// ====== PAGE NAVIGATION WITH DELAY ======
+
+// const navLinks = [
+//   { id: 'home', href: 'index.html' },
+//   { id: 'my-courses', href: 'my-courses.html' },
+//   // { id: 'tutorials', href: 'tutorials.html' },
+//   // { id: 'about', href: 'about.html' },
+//   { id: 'pricing', href: 'pricing.html' }
+// ];
+
+// navLinks.forEach(link => {
+//   const element = document.getElementById(link.id);
+
+//   if (element) {
+//     element.addEventListener("click", () => {
+
+//       // Close mobile menu smoothly
+//       navMenu.classList.remove("show");
+//       icon.classList.remove("fa-xmark");
+//       icon.classList.add("fa-bars");
+
+//       // Optional: small fade effect
+//       document.body.style.opacity = "0.5";
+
+//       setTimeout(() => {
+//         window.location.href = link.href;
+//       }, 500);
+//     });
+//   }
+// });
 
 
 
 
-const modal = document.getElementById("validationModal");
-const closeBtn = document.getElementById("closeModal");
+
+const modall = document.getElementById("validationModal");
+const closebtn = document.getElementById("closeModal");
 const form = document.getElementById("modalForm");
 const password = document.getElementById("password");
 const togglePassword = document.getElementById("togglePassword");
@@ -42,12 +189,12 @@ window.addEventListener("load", () => {
   const isSignedIn = localStorage.getItem("signedIn");
 
   if (!isSignedIn) {
-    modal.classList.add("show");
+    modall.classList.add("show");
   }
 });
 
 closeBtn.addEventListener("click", () => {
-  modal.classList.remove("show");
+  modall.classList.remove("show");
 });
 
 
@@ -78,7 +225,7 @@ form.addEventListener("submit", (e) => {
 
   alert("Registration successful! 🥳");
   form.reset();
-  modal.classList.remove("show");
+  modall.classList.remove("show");
 });
 
 
@@ -88,7 +235,7 @@ window.addEventListener("scroll", () => {
   if (isSignedIn) return;
 
   if (window.scrollY < lastScrollY) {
-    modal.classList.remove("show");
+    modall.classList.remove("show");
   }
 
   lastScrollY = window.scrollY;
@@ -194,6 +341,17 @@ console.log(response.choices[0].message.content);
 function botReply(msg) {
   let reply = "Sorry, I can only answer questions about DesignLearn.";
 
+
+
+  if (msg.includes("hi")) {
+    reply = "hey🙋‍♂️👋 how can i help you.Remmeber i answer only questions related to DESIGN LEARN.";
+  }   
+
+  
+  if (msg.includes("okay")) {
+    reply = "Ask your question about design learn.";
+  } 
+
   if (msg.includes("course")) {
     reply = "DesignLearn offers beginner, intermediate, and advanced graphic design courses with video tutorials.";
   } 
@@ -237,8 +395,4 @@ if(pricingLink) {
     }, 500); // 0.5s delay
   });
 }
-
-
-
-
 

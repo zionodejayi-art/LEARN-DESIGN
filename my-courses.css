@@ -1,0 +1,411 @@
+header{
+    position: sticky;
+    top: 0;
+    z-index: 500;
+    display: flex;
+    background-color: white;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 1px 3px 1px;;
+    padding: 20px 30px;
+    
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+nav{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+nav ul{
+    display: flex;
+    gap: 30px;
+    list-style: none;
+    align-items: center;
+    font-family: "Roboto", sans-serif;
+    cursor: default;
+}
+
+.arm{
+  color: #8a2cff;
+  list-style: none;
+  display: none;
+}
+
+nav li:hover{
+color: #980ffa;
+}
+
+.started{
+    border: none;
+    border-radius: 10px;
+    background: #980ffa;
+    padding: 10px 20px;
+    color: #fff;
+    font-weight: 600;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.started:hover{
+    background-color: #6109a0;
+}
+
+ header h2{
+     font-family: "Roboto", sans-serif;
+     color: #980ffa;
+     cursor: not-allowed;
+}
+
+body{
+  background:#f4f6fa;
+  font-family: Arial, sans-serif;
+}
+
+.dashboard{
+  padding:40px 80px;
+}
+
+.subtitle{
+  color:gray;
+  margin-bottom:30px;
+}
+
+/* ===== STATS ===== */
+.stats{
+  display:flex;
+  gap:20px;
+  margin-bottom:30px;
+}
+
+.stat-box{
+  background:white;
+  padding:20px;
+  border-radius:12px;
+  flex:1;
+  box-shadow:0 4px 10px rgba(0,0,0,0.05);
+}
+
+.stat-box h2{
+  margin-top:10px;
+}
+
+.highlight{
+  background:linear-gradient(to right,#7b2ff7,#f107a3);
+  color:white;
+}
+
+/* ===== TABS ===== */
+.tabs{
+  display:flex;
+  gap:20px;
+  margin-bottom:30px;
+}
+
+.tabs button{
+  padding:10px 20px;
+  border:none;
+  border-radius:20px;
+  background:#e5e7eb;
+  cursor:pointer;
+}
+
+.tabs button:hover{
+  background:#7b2ff7;
+  color:white;
+}
+
+/* ===== COURSES GRID ===== */
+.courses-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(280px,1fr));
+  gap:20px;
+}
+
+
+.video {
+  width: 320px;                /* fixed width makes perfect alignment */
+  background: #ffffff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  transition: 0.3s ease;
+  position: relative;
+}
+
+.video:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+}
+
+/* ================= IMAGE ================= */
+
+.lite {
+  position: relative;
+  overflow: hidden;
+}
+
+.video img.dell {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+  transition: 0.4s ease;
+}
+
+.video:hover img {
+  transform: scale(1.05);
+}
+
+/* Dark overlay */
+.lite::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.3);
+  opacity: 0;
+  transition: 0.3s ease;
+}
+
+.video:hover .lite::after {
+  opacity: 1;
+}
+
+/* ================= PLAY BUTTON ================= */
+
+.fa-play {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) scale(0);
+  font-size: 60px;
+  color: #980ffa;
+  /* background: white; */
+  padding: 18px;
+  border-radius: 50%;
+  transition: 0.3s ease;
+  z-index: 2;
+  cursor: pointer;
+}
+
+.video:hover .fa-play {
+  transform: translate(-50%, -50%) scale(1);
+}
+
+/* ================= TEXT ================= */
+
+.video h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 15px;
+  color: #111827;
+}
+
+.video p {
+  font-size: 14px;
+  color: #6b7280;
+  margin: 0 15px 10px 15px;
+}
+.flex{
+  display:flex;
+  justify-content:space-between;
+  font-size:14px;
+  color:gray;
+}
+
+/* ===== PROGRESS BAR ===== */
+.progress-container{
+  width:100%;
+  height:8px;
+  background:#eee;
+  border-radius:5px;
+  margin:10px 0;
+}
+
+.progress-bar{
+  height:100%;
+  background:linear-gradient(to right,#7b2ff7,#f107a3);
+  border-radius:5px;
+}
+
+/* ===== BUTTONS ===== */
+.enroll-btn,
+.certificate-btn{
+  width:100%;
+  padding:10px;
+  border:none;
+  border-radius:8px;
+  cursor:pointer;
+  color:white;
+}
+
+.enroll-btn{
+  background:#7b2ff7;
+}
+
+.certificate-btn{
+  background:#16a34a;
+}
+
+/* ===== MODAL ===== */
+.modal{
+  display:none;
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,0.6);
+  justify-content:center;
+  align-items:center;
+}
+
+.modal-content{
+  background:white;
+  width:70%;
+  padding:20px;
+  border-radius:12px;
+  position:relative;
+}
+
+.close-btn{
+  position:absolute;
+  top:10px;
+  right:20px;
+  font-size:25px;
+  cursor:pointer;
+}
+
+/* ================= RESPONSIVE ONLY ================= */
+
+/* Tablet */
+@media (max-width: 992px) {
+
+  .dashboard {
+    padding: 30px 40px;
+  }
+
+  .stats {
+    flex-wrap: wrap;
+  }
+
+  .stat-box {
+    flex: 1 1 45%;
+  }
+
+  .modal-content {
+    width: 90%;
+  }
+}
+
+
+/* Mobile */
+@media (max-width: 768px) {
+
+  header {
+    padding: 15px 20px;
+  }
+
+  nav ul {
+    gap: 15px;
+  }
+
+  .dashboard {
+    padding: 20px;
+  }
+
+  .stats {
+    flex-direction: column;
+  }
+
+  .stat-box {
+    width: 100%;
+  }
+
+  .tabs {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .tabs button {
+    flex: 1 1 45%;
+  }
+
+  .courses-grid {
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  }
+
+  .video {
+    width: 100%;   /* overrides fixed 320px only on small screens */
+  }
+
+  .modal-content {
+    width: 95%;
+  }
+}
+
+
+/* Small Mobile */
+@media (max-width: 480px) {
+
+  .dashboard {
+    padding: 15px;
+  }
+
+  .video img.dell {
+    height: 170px;
+  }
+
+  .fa-play {
+    font-size: 45px;
+    padding: 14px;
+  }
+
+
+
+}
+
+/* Hamburger */
+.arm {
+  display: none;
+  cursor: pointer;
+  font-size: 22px;
+  z-index: 1001;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+
+  nav {
+    position: relative;
+  }
+
+  nav ul {
+    position: fixed;
+    top: 0;
+    right: -250px;
+    height: 100vh;
+    width: 250px;
+    background: #fff;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 80px 20px;
+    transition: right 0.4s ease;
+  }
+
+  nav ul li {
+    margin: 15px 0;
+    font-size: 18px;
+    border-bottom: 1px solid#a855f7;
+  }
+
+  nav ul.show {
+    right: 0;
+  }
+
+  .arm {
+    display: block;
+  }
+
+}

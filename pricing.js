@@ -8,6 +8,56 @@ if(homeLink) {
   });
 }
 
+const menuToggle = document.getElementById("menuToggle");
+const navMenu = document.getElementById("navLinks");
+const icon = menuToggle.querySelector("i");
+
+// Toggle mobile menu
+menuToggle.addEventListener("click", () => {
+  navMenu.classList.toggle("show");
+
+  if (navMenu.classList.contains("show")) {
+    icon.classList.remove("fa-bars");
+    icon.classList.add("fa-xmark");
+  } else {
+    icon.classList.remove("fa-xmark");
+    icon.classList.add("fa-bars");
+  }
+});
+
+
+// ====== PAGE NAVIGATION WITH DELAY ======
+
+const navLinks = [
+  { id: 'home', href: 'index.html' },
+  { id: 'my-courses', href: 'my-courses.html' },
+  { id: 'tutorials', href: 'tutorials.html' },
+  { id: 'about', href: 'about.html' },
+  { id: 'pricing', href: 'pricing.html' }
+];
+
+navLinks.forEach(link => {
+  const element = document.getElementById(link.id);
+
+  if (element) {
+    element.addEventListener("click", () => {
+
+      // Close mobile menu smoothly
+      navMenu.classList.remove("show");
+      icon.classList.remove("fa-xmark");
+      icon.classList.add("fa-bars");
+
+      // Optional: small fade effect
+      document.body.style.opacity = "0.5";
+
+      setTimeout(() => {
+        window.location.href = link.href;
+      }, 500);
+    });
+  }
+});
+
+
 
 
 // Get toggle buttons

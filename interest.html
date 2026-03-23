@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Select Interests</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+background:#f5f5f5;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+/* CARD */
+
+.interest-section{
+background:white;
+padding:50px;
+border-radius:20px;
+width:600px;
+text-align:center;
+box-shadow:0 10px 30px rgba(0,0,0,0.08);
+}
+
+/* PROGRESS BAR */
+
+.progress-bar{
+height:6px;
+background:linear-gradient(90deg,#7a00ff,#b300ff);
+border-radius:20px;
+margin-bottom:40px;
+}
+
+/* ICON */
+
+.icon{
+width:70px;
+height:70px;
+background:#eee6ff;
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+margin:auto;
+font-size:30px;
+color:#7a00ff;
+margin-bottom:20px;
+}
+
+/* TEXT */
+
+h1{
+font-size:32px;
+margin-bottom:10px;
+}
+
+p{
+color:#666;
+margin-bottom:30px;
+}
+
+/* GRID */
+
+.interest-grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:15px;
+margin-bottom:40px;
+}
+
+/* BUTTONS */
+
+.interest{
+padding:15px;
+border-radius:12px;
+border:2px solid #ddd;
+background:white;
+font-size:16px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.interest:hover{
+border-color:#7a00ff;
+}
+
+.interest.active{
+border-color:#7a00ff;
+background:#f3eaff;
+color:#7a00ff;
+}
+
+/* BOTTOM BUTTONS */
+
+.buttons{
+display:flex;
+justify-content:space-between;
+}
+
+.back-btn{
+padding:12px 30px;
+border-radius:12px;
+border:1px solid #ccc;
+background:white;
+cursor:pointer;
+}
+
+.complete-btn{
+padding:14px 40px;
+border:none;
+border-radius:12px;
+background:linear-gradient(90deg,#7a00ff,#b300ff);
+color:white;
+font-size:16px;
+cursor:pointer;
+}
+
+.complete-btn:hover{
+opacity:0.9;
+}
+
+</style>
+
+</head>
+<body>
+
+<section class="interest-section">
+
+<div class="progress-bar"></div>
+
+<div class="icon">
+<i class="fa-solid fa-book-open"></i>
+</div>
+
+<h1>What interests you?</h1>
+<p>Select all that apply</p>
+
+<div class="interest-grid">
+
+<button class="interest active">Logo Design</button>
+<button class="interest">Branding</button>
+
+<button class="interest">Typography</button>
+<button class="interest">Color Theory</button>
+
+<button class="interest">Illustration</button>
+<button class="interest">UI/UX Design</button>
+
+<button class="interest">Motion Graphics</button>
+<button class="interest">Print Design</button>
+
+</div>
+
+<div class="buttons">
+
+<button class="back-btn" onclick="goBack()">Back</button>
+
+<button class="complete-btn" onclick="complete()">Complete</button>
+
+</div>
+
+</section>
+
+
+<script>
+
+const interests = document.querySelectorAll(".interest")
+
+interests.forEach(button => {
+
+button.addEventListener("click", () => {
+
+button.classList.toggle("active")
+
+})
+
+})
+
+function complete(){
+
+window.location.href = "index.html"
+
+}
+
+function goBack(){
+
+window.location.href = "Getstarted.html"
+
+}
+
+</script>
+
+</body>
+</html>

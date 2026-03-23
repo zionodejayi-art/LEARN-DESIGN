@@ -24,6 +24,39 @@
     "courseTitle": "Graphics Basics",
     "description": "Learn to create professional logos from concept to final design using industry-standard...",
     "duration": 20,
+    "courseLevl": "Intermediate"
+  },
+
+   {
+    "id": 4,
+    "image": "the-new-york-public-library-YvTdlk9ybKA-unsplash.jpg",
+    "videoUrl": "https://www.youtube.com/embed/8P_WODY1c74?si=Ba5Rk48bCbcqBY4I",
+    "courseTitle": "Digital Illustration Basics",
+    "description": "Start your illustration journey with fundamental techniques and digital drawing tools.",
+    "duration": 20,
+    "courseLevl": "Beginner"
+  },
+
+  
+   {
+    "id": 5,
+    "image": "the-new-york-public-library-YvTdlk9ybKA-unsplash.jpg",
+    "videoUrl": "https://www.youtube.com/embed/8P_WODY1c74?si=Ba5Rk48bCbcqBY4I",
+    "courseTitle": "Branding & Identity Design",
+    "description": "Build complete brand identities from strategy to execution, including logo systems and guidelines.",
+    "duration": 20,
+    "courseLevl": "Advanced"
+  },
+
+  {
+    "id": 6,
+    "image": "the-new-york-public-library-YvTdlk9ybKA-unsplash.jpg",
+    "videoUrl": "https://www.youtube.com/embed/8P_WODY1c74?si=Ba5Rk48bCbcqBY4I",
+    "courseTitle": "Graphic Design Fundamentals",
+    "description": "Comprehensive introduction to graphic design principles, tools, and best practices for beginners.",
+    "duration": 20,
     "courseLevl": "Beginner"
   }
+  
+
 ]

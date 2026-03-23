@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/pro.css">
+    <link rel="shortcut icon" href="/assets/ChatGPT Image Jan 21, 2026, 10_32_03 AM(1).png" type="image/x-icon">
+</head>
+<body>
+    <header>
+  <h2 class="logo"><b>DesignLearn</b></h2>
+
+  <nav>
+    <ul id="navLinks">
+      <li id="home">Home</li>
+      <li id="my-courses">My Courses</li>
+      <li id="certificates">Certificates</li>
+      <li id="tutorials">Tutorials</li>
+      <li id="about">About</li>
+      <li id="pricing">Pricing</li>
+
+      <li id="setting">
+        <i class="fa fa-cog"></i>
+      </li>
+    </ul>
+
+    <a href="/Getstarted.html">
+      <button class="started">Get Started</button>
+    </a>
+
+    <div class="arm" id="menuToggle">
+      <i class="fa-solid fa-bars"></i>
+    </div>
+  </nav>
+</header>
+
+<section class="pro-section">
+
+<div class="pro-title">
+  <span class="badge">Pro Plan</span>
+  <h1>Subscribe to Pro</h1>
+  <p>Unlock unlimited access to all courses and resources.</p>
+</div>
+
+<div class="pro-container">
+
+<!-- LEFT SIDE -->
+
+<div class="plan-box">
+
+<h3>Choose Your Plan</h3>
+
+<div class="toggle-plan">
+
+<span class="active-plan" id="monthlyBtn">Monthly</span>
+
+<div class="toggle-switch" id="toggleSwitch">
+<div class="toggle-circle"></div>
+</div>
+
+<span id="yearlyBtn">Yearly</span>
+
+</div>
+
+<h2 id="price">$29 <small>/month</small></h2>
+
+<p class="save">Save $58 per year</p>
+
+<hr>
+
+<div class="features">
+
+<h4>What's Included</h4>
+
+<ul>
+<li>Unlimited Course Access</li>
+<li>Certificates</li>
+<li>Mobile App</li>
+<li>Downloadable Resources</li>
+<li>Community Access</li>
+<li>Priority Support</li>
+</ul>
+
+</div>
+
+</div>
+
+
+<!-- RIGHT SIDE -->
+
+<div class="payment-box">
+
+<h3>Payment Information</h3>
+<input type="text" id="fullname" placeholder="Full Name">
+
+<input type="email" id="email" placeholder="Email Address">
+
+<input type="text" id="card" placeholder="Card Number">
+
+<div class="row">
+<input type="text" id="expiry" placeholder="MM/YY">
+<input type="text" id="cvv" placeholder="CVV">
+</div>
+
+<p id="errorMessage" class="error-message"></p>
+<div class="summary">
+
+<p>Pro Plan (Yearly) <span id="summaryPrice">$290</span></p>
+
+<p class="discount">Annual discount <span id="discount">-$58</span></p>
+
+<p>Total <span class="total" id="totalPrice">$232</span></p>
+
+</div>
+<div class="summary">
+
+<p>Pro Plan <span id="summaryPrice">$29</span></p>
+<p>Total <span class="total" id="totalPrice">$29</span></p>
+
+</div>
+
+<button class="subscribe-btn" id="subscribeBtn">
+  Subscribe Now
+</button>
+
+<p id="successMessage" class="success-message"></p>
+
+</div>
+
+</div>
+
+</section>
+<script src="/pro.js"></script>
+<script src="/connect.js"></script>
+</body>
+</html>
